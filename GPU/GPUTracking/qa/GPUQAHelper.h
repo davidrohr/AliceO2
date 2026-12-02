@@ -127,7 +127,7 @@ struct GPUTPCTrkLbl_ret {
   int64_t id = -1;
   GPUTPCTrkLbl_ret() = default;
   template <class T>
-  GPUTPCTrkLbl_ret(T) {};
+  GPUTPCTrkLbl_ret(T){};
 #ifndef GPUCA_RUN2
   GPUTPCTrkLbl_ret(const MCCompLabel& a) : id(a.getTrackEventSourceID()) {};
 #endif
