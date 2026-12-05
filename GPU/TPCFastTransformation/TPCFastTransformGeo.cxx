@@ -19,7 +19,6 @@
 #include "GPUCommonMath.h"
 #include "GPUCommonLogger.h"
 
-
 using namespace o2::gpu;
 
 TPCFastTransformGeo::TPCFastTransformGeo()
