@@ -21,7 +21,6 @@
 #include "TPCFastTransform.h"
 #include "GPUCommonLogger.h"
 
-
 #if !defined(GPUCA_STANDALONE)
 #include "TFile.h"
 #include "GPUCommonLogger.h"

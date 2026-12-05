@@ -17,7 +17,6 @@
 #include "IrregularSpline2D3D.h"
 #include "GPUCommonLogger.h"
 
-
 using namespace o2::gpu;
 
 IrregularSpline2D3D::IrregularSpline2D3D() : FlatObject(), mGridU(), mGridV()
